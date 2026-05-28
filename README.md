@@ -119,12 +119,15 @@ Used in the Intelligent Information Agent to enrich LLM responses with hospital-
 
 ## 🎥 Demo
 
-A full system demonstration video is available here:
-
 <p align="center">
-  <img src="assets/demo.mp4" width="850"/>
+  <a href="assets/demo.mp4">
+    <img src="assets/demo-cover.png" width="850" alt="MİHMANDAR Demo Video"/>
+  </a>
 </p>
 
+<p align="center">
+  Click the image to watch the demo video.
+</p>
 ---
 
 ## 📄 Presentation
