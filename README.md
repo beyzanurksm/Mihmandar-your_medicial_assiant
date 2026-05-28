@@ -128,6 +128,7 @@ Used in the Intelligent Information Agent to enrich LLM responses with hospital-
 <p align="center">
   Click the image to watch the demo video.
 </p>
+
 ---
 
 ## 📄 Presentation
@@ -161,5 +162,15 @@ Detailed project presentation:
 
 This repository focuses on system design and architecture-level demonstration.  
 Some production-level components and sensitive integrations are not included.
+
+---
+
+## 👥 Developers
+
+This project was developed collaboratively by:
+
+- [Beyzanur Kasım](https://github.com/beyzanurksm)
+- [Sena Terzi](https://github.com/sena-terzi)
+- [Beyza Nur Karahasanoğlu](https://github.com/BeyzaNurCom)
 
 ---
